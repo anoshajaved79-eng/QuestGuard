@@ -1,6 +1,6 @@
 # QuestGuard
 
-**Manual QA Testing Project — SauceDemo**
+**Manual QA Testing Project at SauceDemo**
 
 **SkillMe Internship | Week 1**
 
@@ -41,13 +41,13 @@ QuestGuard covers the testing of an e-commerce shopping journey, from user login
 
 ## Defects Identified
 
-### QG-BUG-01 — Empty Cart Checkout
+### QG-BUG-01-Empty Cart Checkout
 
 **Severity:** Medium | **Priority:** High
 
 The application allowed checkout to continue with an empty cart. The checkout overview displayed a $0.00 total, and an order confirmation was generated.
 
-### QG-BUG-02 — Potential Postal-Code Validation Issue
+### QG-BUG-02-Potential Postal-Code Validation Issue
 
 **Severity:** Low | **Priority:** Low
 
@@ -95,5 +95,5 @@ Testing was limited to manual functional testing on one browser and operating sy
 
 **Anosha Javed**  
 Software Quality Assurance Intern  
-BS Information Technology Student  
-SkillMe Internship — Week 1
+Student of BS Information Technology 
+SkillMe Internship - Week 1 Task

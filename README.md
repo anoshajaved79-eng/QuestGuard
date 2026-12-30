@@ -90,6 +90,13 @@ QuestGuard/
 ## Testing Limitations
 
 Testing was limited to manual functional testing on one browser and operating system. API, security, performance, database, and cross-browser testing were outside the project scope.
+## Internship
+
+This project was built during the remote [QA internship](https://www.skill-me-intern.in/internships/software-testing-qa?utm_source=github&utm_medium=readme&utm_campaign=project_readme) at [SkillMe](https://www.skill-me-intern.in/?utm_source=github&utm_medium=readme). Each weekly milestone was reviewed and approved by the SkillMe team.
+
+[![SkillMe QA internship](https://img.shields.io/static/v1?label=SkillMe&message=QA%20internship&color=4f46e5)](https://www.skill-me-intern.in/portfolio.html?student_id=4491)
+
+Verified Proof of Work: https://www.skill-me-intern.in/portfolio.html?student_id=4491
 
 ## Author
 
